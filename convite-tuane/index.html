@@ -1,0 +1,695 @@
+<!doctype html>
+<html lang="pt-BR">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Convite Prescrevo Seguro</title>
+<meta name="description" content="Convite pessoal para a Dra. Tuane Damaceno Couto testar o Prescrevo Seguro por 14 dias: cadastro, primeiro acesso, uso no celular e no consultório.">
+<meta name="robots" content="noindex, nofollow">
+<meta name="theme-color" content="#F5F8F7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#0A0F16" media="(prefers-color-scheme: dark)">
+<meta property="og:title" content="Convite para a Dra. Tuane Damaceno Couto">
+<meta property="og:description" content="Teste o Prescrevo Seguro por 14 dias, sem custo e sem cartão.">
+<link rel="icon" href="logo.png">
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Hanken+Grotesk:wght@400;500;600;700&family=Newsreader:opsz,wght@6..72,400;6..72,500&display=swap" rel="stylesheet">
+<style>
+:root{
+  --bg:#F5F8F7; --surface:#FFFFFF; --surface-2:#EEF3F1; --line:#DDE5E2;
+  --text:#0F182A; --muted:#5B6678; --soft:#8A94A3;
+  --accent:#0EA871; --accent-ink:#08744E; --accent-soft:#E4F5EE; --accent-line:#BFE6D5;
+  --warn:#9A5B00; --warn-soft:#FFF4E0;
+  --shadow:0 1px 2px rgba(15,24,42,.04),0 8px 28px rgba(15,24,42,.06);
+  --radius:18px;
+}
+@media (prefers-color-scheme: dark){
+  :root:not([data-theme="light"]){
+    --bg:#0A0F16; --surface:#111822; --surface-2:#16202C; --line:#223040;
+    --text:#E8EDF3; --muted:#A3AEBD; --soft:#77839A;
+    --accent:#2DD49A; --accent-ink:#5BE3B3; --accent-soft:#0F2A22; --accent-line:#1E4D3D;
+    --warn:#F4C072; --warn-soft:#2A2112;
+    --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+  }
+}
+:root[data-theme="dark"]{
+  --bg:#0A0F16; --surface:#111822; --surface-2:#16202C; --line:#223040;
+  --text:#E8EDF3; --muted:#A3AEBD; --soft:#77839A;
+  --accent:#2DD49A; --accent-ink:#5BE3B3; --accent-soft:#0F2A22; --accent-line:#1E4D3D;
+  --warn:#F4C072; --warn-soft:#2A2112;
+  --shadow:0 1px 2px rgba(0,0,0,.3),0 10px 30px rgba(0,0,0,.35);
+}
+*{box-sizing:border-box}
+html{scroll-behavior:smooth;-webkit-text-size-adjust:100%}
+body{margin:0;background:var(--bg);color:var(--text);font:16px/1.6 "Hanken Grotesk",system-ui,-apple-system,"Segoe UI",sans-serif;-webkit-font-smoothing:antialiased}
+a{color:var(--accent-ink)}
+.serif{font-family:"Newsreader",Georgia,serif;font-weight:400;letter-spacing:-.01em}
+.wrap{max-width:1120px;margin:0 auto;padding:0 16px}
+@media(min-width:720px){.wrap{padding:0 28px}}
+
+/* topo */
+.top{position:sticky;top:0;z-index:20;background:color-mix(in srgb,var(--bg) 96%,transparent);backdrop-filter:saturate(1.4) blur(12px);-webkit-backdrop-filter:saturate(1.4) blur(12px);border-bottom:1px solid var(--line)}
+.top .wrap{display:flex;align-items:center;gap:12px;height:60px}
+.brand{display:flex;align-items:center;gap:10px;font-weight:700;letter-spacing:-.01em;text-decoration:none;color:var(--text)}
+.brand img{width:30px;height:30px;border-radius:8px}
+.top .sp{flex:1}
+.pill{display:inline-flex;align-items:center;gap:6px;font-size:13px;font-weight:600;color:var(--accent-ink);background:var(--accent-soft);border:1px solid var(--accent-line);padding:5px 11px;border-radius:999px;white-space:nowrap}
+.pill i{width:7px;height:7px;border-radius:50%;background:var(--accent)}
+
+/* hero */
+.hero{padding-top:44px;padding-bottom:28px}
+.hero-grid{display:grid;gap:36px;align-items:center}
+@media(min-width:900px){.hero-grid{grid-template-columns:1.15fr .85fr;gap:56px}.hero{padding-top:72px;padding-bottom:48px}}
+.eyebrow{font-size:12.5px;font-weight:700;letter-spacing:.14em;text-transform:uppercase;color:var(--accent-ink)}
+h1{font-size:clamp(34px,6vw,58px);line-height:1.04;margin:14px 0 18px;font-family:"Newsreader",Georgia,serif;font-weight:400;letter-spacing:-.02em}
+h1 em{font-style:italic;color:var(--muted)}
+.lead{font-size:18px;color:var(--muted);max-width:560px;margin:0 0 26px}
+.letter{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:20px 22px;box-shadow:var(--shadow);max-width:580px;margin-bottom:26px}
+.letter p{margin:0 0 10px}
+.letter p:last-child{margin:0}
+.sign{display:flex;align-items:center;gap:12px;margin-top:14px;padding-top:14px;border-top:1px solid var(--line)}
+.sign .av{width:38px;height:38px;border-radius:50%;background:var(--accent-soft);color:var(--accent-ink);display:grid;place-items:center;font-weight:700;font-size:14px;border:1px solid var(--accent-line)}
+.sign b{display:block;font-size:15px}
+.sign span{font-size:13px;color:var(--muted)}
+.cta-row{display:flex;flex-wrap:wrap;gap:12px;align-items:center}
+.btn{display:inline-flex;align-items:center;justify-content:center;gap:9px;font:600 16px/1 "Hanken Grotesk",system-ui,sans-serif;padding:16px 22px;border-radius:14px;text-decoration:none;border:1px solid transparent;cursor:pointer;transition:transform .15s,box-shadow .15s,background .15s}
+.btn-primary{background:var(--accent);color:#fff;box-shadow:0 6px 18px color-mix(in srgb,var(--accent) 35%,transparent)}
+:root[data-theme="dark"] .btn-primary{color:#05261A}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .btn-primary{color:#05261A}}
+.btn-primary:hover{transform:translateY(-1px)}
+.btn-ghost{background:var(--surface);color:var(--text);border-color:var(--line)}
+.btn svg{width:18px;height:18px}
+.facts{display:flex;flex-wrap:wrap;gap:8px 18px;margin-top:18px;font-size:14px;color:var(--muted)}
+.facts span{display:inline-flex;align-items:center;gap:7px}
+.facts svg{width:16px;height:16px;color:var(--accent)}
+
+/* celular */
+.phone-stage{display:flex;justify-content:center;position:relative}
+.phone-stage::before{content:"";position:absolute;inset:8% 6% 4%;background:radial-gradient(closest-side,color-mix(in srgb,var(--accent) 22%,transparent),transparent);filter:blur(30px);z-index:0}
+.phone{position:relative;z-index:1;width:min(300px,78vw);aspect-ratio:780/1688;border-radius:44px;padding:10px;background:#0E141C;box-shadow:0 30px 60px rgba(15,24,42,.22),inset 0 0 0 2px #2A3442}
+.phone img{width:100%;height:100%;object-fit:cover;object-position:top;border-radius:35px;display:block;background:#fff}
+.phone::after{content:"";position:absolute;top:18px;left:50%;transform:translateX(-50%);width:84px;height:22px;border-radius:12px;background:#0E141C}
+.phone-cap{position:absolute;z-index:2;bottom:-12px;left:50%;transform:translateX(-50%);background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);border-radius:999px;padding:8px 14px;font-size:13px;color:var(--muted);white-space:nowrap}
+
+/* navegação de etapas */
+.steps-nav{position:sticky;top:60px;z-index:15;background:color-mix(in srgb,var(--bg) 97%,transparent);backdrop-filter:blur(10px);-webkit-backdrop-filter:blur(10px);border-bottom:1px solid var(--line)}
+.steps-nav .wrap{display:flex;gap:8px;overflow-x:auto;padding-top:10px;padding-bottom:10px;scrollbar-width:none}
+.steps-nav .wrap::-webkit-scrollbar{display:none}
+.chip{flex:0 0 auto;display:inline-flex;align-items:center;gap:8px;font-size:14px;font-weight:600;color:var(--muted);text-decoration:none;padding:8px 13px 8px 8px;border-radius:999px;border:1px solid var(--line);background:var(--surface);transition:all .15s}
+.chip b{width:24px;height:24px;border-radius:50%;display:grid;place-items:center;font-size:12px;background:var(--surface-2);color:var(--muted)}
+.chip.on{color:var(--accent-ink);border-color:var(--accent-line);background:var(--accent-soft)}
+.chip.on b{background:var(--accent);color:#fff}
+.chip.done b{background:var(--accent-soft);color:var(--accent-ink)}
+
+/* seções */
+section.step{padding:56px 0 8px;scroll-margin-top:120px}
+.step-head{display:flex;gap:16px;align-items:flex-start;margin-bottom:22px}
+.num{flex:0 0 auto;width:48px;height:48px;border-radius:14px;background:var(--accent);color:#fff;display:grid;place-items:center;font:500 24px/1 "Newsreader",Georgia,serif}
+:root[data-theme="dark"] .num{color:#05261A}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .num{color:#05261A}}
+h2{font:400 clamp(28px,4vw,38px)/1.1 "Newsreader",Georgia,serif;letter-spacing:-.015em;margin:2px 0 6px}
+.step-head p{margin:0;color:var(--muted);max-width:640px}
+.time{display:inline-block;margin-top:8px;font-size:13px;font-weight:600;color:var(--soft)}
+
+.grid2{display:grid;gap:18px}
+@media(min-width:860px){.grid2{grid-template-columns:1fr 1fr;gap:22px}}
+.card{background:var(--surface);border:1px solid var(--line);border-radius:var(--radius);padding:22px;box-shadow:var(--shadow)}
+.card h3{margin:0 0 12px;font-size:17px;letter-spacing:-.005em}
+.card .kicker{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--accent-ink);margin-bottom:6px}
+
+ol.sub{list-style:none;margin:0;padding:0;counter-reset:s}
+ol.sub li{counter-increment:s;position:relative;padding:0 0 16px 40px}
+ol.sub li:last-child{padding-bottom:0}
+ol.sub li::before{content:counter(s);position:absolute;left:0;top:1px;width:26px;height:26px;border-radius:50%;background:var(--accent-soft);color:var(--accent-ink);border:1px solid var(--accent-line);display:grid;place-items:center;font-size:13px;font-weight:700}
+ol.sub li::after{content:"";position:absolute;left:12.5px;top:30px;bottom:4px;width:1px;background:var(--line)}
+ol.sub li:last-child::after{display:none}
+ol.sub b{color:var(--text)}
+.k{display:inline-block;font-size:.88em;font-weight:600;padding:1px 8px;border-radius:7px;background:var(--surface-2);border:1px solid var(--line);color:var(--text);white-space:nowrap}
+
+/* mini telas */
+.mock{border:1px solid var(--line);border-radius:16px;background:var(--surface-2);padding:16px;font-size:14px}
+.mock .mt{font-size:12px;font-weight:700;letter-spacing:.12em;text-transform:uppercase;color:var(--soft);margin-bottom:10px}
+.field{margin-bottom:10px}
+.field label{display:block;font-size:12.5px;font-weight:600;color:var(--muted);margin-bottom:4px}
+.field div{background:var(--surface);border:1px solid var(--line);border-radius:10px;padding:9px 12px;color:var(--soft)}
+.mock .fakebtn{background:var(--accent);color:#fff;text-align:center;border-radius:10px;padding:10px;font-weight:600;margin-top:4px}
+:root[data-theme="dark"] .mock .fakebtn{color:#05261A}
+@media (prefers-color-scheme: dark){:root:not([data-theme="light"]) .mock .fakebtn{color:#05261A}}
+.mock .note{font-size:12.5px;color:var(--soft);text-align:center;margin-top:8px}
+.mail{background:var(--surface);border:1px solid var(--line);border-radius:12px;padding:14px}
+.mail .from{font-size:12.5px;color:var(--soft)}
+.mail .subj{font-weight:700;margin:2px 0 8px}
+.mail .bts{display:flex;gap:8px;flex-wrap:wrap;margin-top:10px}
+.mail .bts span{font-size:13px;font-weight:600;padding:8px 12px;border-radius:8px}
+.mail .b1{background:var(--accent);color:#fff}
+.mail .b2{background:var(--surface-2);border:1px solid var(--line);color:var(--muted)}
+
+.callout{display:flex;gap:12px;align-items:flex-start;border-radius:14px;padding:14px 16px;font-size:14.5px;margin-top:16px;background:var(--accent-soft);border:1px solid var(--accent-line)}
+.callout.warn{background:var(--warn-soft);border-color:color-mix(in srgb,var(--warn) 35%,transparent)}
+.callout svg{flex:0 0 auto;width:20px;height:20px;margin-top:2px;color:var(--accent-ink)}
+.callout.warn svg{color:var(--warn)}
+.callout p{margin:0}
+
+/* abas iPhone/Android */
+.tabs{display:inline-flex;padding:4px;border-radius:14px;background:var(--surface-2);border:1px solid var(--line);margin-bottom:18px}
+.tabs button{font:600 15px/1 "Hanken Grotesk",system-ui,sans-serif;border:0;background:transparent;color:var(--muted);padding:11px 18px;border-radius:10px;cursor:pointer;display:inline-flex;align-items:center;gap:8px}
+.tabs button[aria-selected="true"]{background:var(--surface);color:var(--text);box-shadow:var(--shadow)}
+.tabs svg{width:17px;height:17px}
+.panel[hidden]{display:none}
+.sheet{border:1px solid var(--line);border-radius:16px;background:var(--surface);overflow:hidden}
+.sheet .row{display:flex;align-items:center;justify-content:space-between;gap:12px;padding:12px 14px;border-top:1px solid var(--line);font-size:14.5px}
+.sheet .row:first-child{border-top:0}
+.sheet .row.hl{background:var(--accent-soft);color:var(--accent-ink);font-weight:700}
+.sheet .row svg{width:18px;height:18px;color:var(--soft)}
+.sheet .row.hl svg{color:var(--accent-ink)}
+.toggle{width:44px;height:26px;border-radius:999px;background:var(--line);position:relative;flex:0 0 auto}
+.toggle::after{content:"";position:absolute;top:3px;left:3px;width:20px;height:20px;border-radius:50%;background:#fff;box-shadow:0 1px 3px rgba(0,0,0,.2)}
+.homeicon{display:flex;align-items:center;gap:14px;margin-top:14px}
+.homeicon img{width:56px;height:56px;border-radius:14px;box-shadow:var(--shadow);background:#fff}
+.homeicon span{font-size:13.5px;color:var(--muted)}
+
+/* funções */
+.features{display:grid;gap:14px;align-items:start}
+@media(min-width:640px){.features{grid-template-columns:1fr 1fr}}
+@media(min-width:1000px){.features{grid-template-columns:1fr 1fr 1fr}}
+details.feat{background:var(--surface);border:1px solid var(--line);border-radius:16px;box-shadow:var(--shadow);overflow:hidden}
+details.feat summary{list-style:none;cursor:pointer;padding:18px;display:flex;gap:14px;align-items:flex-start}
+details.feat summary::-webkit-details-marker{display:none}
+.ficon{flex:0 0 auto;width:42px;height:42px;border-radius:12px;background:var(--accent-soft);color:var(--accent-ink);display:grid;place-items:center;border:1px solid var(--accent-line)}
+.ficon svg{width:21px;height:21px}
+details.feat h3{margin:0 0 3px;font-size:16.5px}
+details.feat summary p{margin:0;font-size:14px;color:var(--muted)}
+.chev{margin-left:auto;flex:0 0 auto;width:20px;height:20px;color:var(--soft);transition:transform .2s;margin-top:10px}
+details.feat[open] .chev{transform:rotate(180deg)}
+.feat-body{padding:0 18px 18px 74px;font-size:14.5px;color:var(--muted)}
+.feat-body ol{margin:0;padding-left:18px}
+.feat-body li{margin-bottom:6px}
+.feat-body .path{display:inline-block;font-size:12.5px;font-weight:600;color:var(--accent-ink);margin-bottom:8px}
+
+/* checklist */
+.check{list-style:none;padding:0;margin:0}
+.check li{border-top:1px solid var(--line)}
+.check li:first-child{border-top:0}
+.check label{display:flex;gap:12px;align-items:flex-start;padding:13px 2px;cursor:pointer;font-size:15px}
+.check input{appearance:none;-webkit-appearance:none;flex:0 0 auto;width:22px;height:22px;border-radius:7px;border:1.5px solid var(--line);background:var(--surface);margin:1px 0 0;display:grid;place-items:center;cursor:pointer}
+.check input:checked{background:var(--accent);border-color:var(--accent)}
+.check input:checked::after{content:"";width:6px;height:11px;border:solid #fff;border-width:0 2.5px 2.5px 0;transform:rotate(45deg) translate(-1px,-1px)}
+.check input:checked + span{color:var(--soft);text-decoration:line-through}
+.bar{height:8px;border-radius:999px;background:var(--surface-2);overflow:hidden;margin:6px 0 14px;border:1px solid var(--line)}
+.bar i{display:block;height:100%;width:0;background:var(--accent);transition:width .3s}
+.bar-lbl{font-size:13px;color:var(--muted);font-weight:600}
+
+.principle{margin:64px 0 0;padding:34px 24px;border-radius:24px;background:var(--surface);border:1px solid var(--line);box-shadow:var(--shadow);text-align:center}
+.principle .serif{font-size:clamp(24px,3.6vw,34px);line-height:1.2;margin:0 auto 10px;max-width:760px}
+.principle p{color:var(--muted);margin:0 auto;max-width:640px}
+
+footer{margin-top:56px;border-top:1px solid var(--line);padding:28px 0 calc(40px + env(safe-area-inset-bottom));font-size:13.5px;color:var(--muted)}
+footer .wrap{display:grid;gap:10px}
+.theme-sw{display:inline-flex;gap:4px;padding:3px;border-radius:10px;border:1px solid var(--line);background:var(--surface)}
+.theme-sw button{font:600 12.5px/1 "Hanken Grotesk",system-ui,sans-serif;border:0;background:transparent;color:var(--muted);padding:7px 10px;border-radius:7px;cursor:pointer}
+.theme-sw button[aria-pressed="true"]{background:var(--surface-2);color:var(--text)}
+.reveal{opacity:0;transform:translateY(14px);transition:opacity .6s ease,transform .6s ease}
+.reveal.in{opacity:1;transform:none}
+@media (prefers-reduced-motion: reduce){.reveal{opacity:1;transform:none;transition:none}html{scroll-behavior:auto}}
+.hide-sm{display:none}
+@media(min-width:560px){.hide-sm{display:inline}}
+</style>
+</head>
+<body>
+
+<svg width="0" height="0" style="position:absolute" aria-hidden="true">
+  <defs>
+    <symbol id="i-check" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M20 6 9 17l-5-5"/></symbol>
+    <symbol id="i-arrow" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M5 12h14"/><path d="m12 5 7 7-7 7"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m6 9 6 6 6-6"/></symbol>
+    <symbol id="i-info" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 16v-4"/><path d="M12 8h.01"/></symbol>
+    <symbol id="i-alert" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m21.73 18-8-14a2 2 0 0 0-3.48 0l-8 14A2 2 0 0 0 4 21h16a2 2 0 0 0 1.73-3"/><path d="M12 9v4"/><path d="M12 17h.01"/></symbol>
+    <symbol id="i-phone" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="5" y="2" width="14" height="20" rx="2"/><path d="M12 18h.01"/></symbol>
+    <symbol id="i-share" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 2v13"/><path d="m16 6-4-4-4 4"/><path d="M4 12v8a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2v-8"/></symbol>
+    <symbol id="i-plus" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="3" width="18" height="18" rx="4"/><path d="M12 8v8"/><path d="M8 12h8"/></symbol>
+    <symbol id="i-dots" viewBox="0 0 24 24" fill="currentColor"><circle cx="12" cy="5" r="2"/><circle cx="12" cy="12" r="2"/><circle cx="12" cy="19" r="2"/></symbol>
+    <symbol id="i-file" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M15 2H6a2 2 0 0 0-2 2v16a2 2 0 0 0 2 2h12a2 2 0 0 0 2-2V7Z"/><path d="M14 2v4a2 2 0 0 0 2 2h4"/><path d="M8 13h8"/><path d="M8 17h5"/></symbol>
+    <symbol id="i-flask" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M10 2v7.5L4.5 19A2 2 0 0 0 6.2 22h11.6a2 2 0 0 0 1.7-3L14 9.5V2"/><path d="M8.5 2h7"/><path d="M7 16h10"/></symbol>
+    <symbol id="i-edit" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M12 20h9"/><path d="M16.5 3.5a2.1 2.1 0 0 1 3 3L7 19l-4 1 1-4Z"/></symbol>
+    <symbol id="i-cal" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="4" width="18" height="18" rx="2"/><path d="M16 2v4"/><path d="M8 2v4"/><path d="M3 10h18"/><path d="M12 14v4"/><path d="M10 16h4"/></symbol>
+    <symbol id="i-calc" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="4" y="2" width="16" height="20" rx="2"/><path d="M8 6h8"/><path d="M8 11h.01"/><path d="M12 11h.01"/><path d="M16 11h.01"/><path d="M8 15h.01"/><path d="M12 15h.01"/><path d="M16 15h.01"/><path d="M8 19h8"/></symbol>
+    <symbol id="i-book" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M4 19.5v-15A2.5 2.5 0 0 1 6.5 2H20v20H6.5a2.5 2.5 0 0 1 0-5H20"/><path d="m9 10 2 2 4-4"/></symbol>
+    <symbol id="i-user" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="M16 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="10" cy="7" r="4"/><path d="M19 8v6"/><path d="M22 11h-6"/></symbol>
+    <symbol id="i-star" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><path d="m12 2 3.1 6.3 6.9 1-5 4.9 1.2 6.8L12 17.8 5.8 21l1.2-6.8-5-4.9 6.9-1Z"/></symbol>
+    <symbol id="i-lock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="3" y="11" width="18" height="11" rx="2"/><path d="M7 11V7a5 5 0 0 1 10 0v4"/></symbol>
+    <symbol id="i-card" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><rect x="2" y="5" width="20" height="14" rx="2"/><path d="M2 10h20"/></symbol>
+    <symbol id="i-clock" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round"><circle cx="12" cy="12" r="10"/><path d="M12 6v6l4 2"/></symbol>
+    <symbol id="i-apple" viewBox="0 0 24 24" fill="currentColor"><path d="M16.4 12.6c0-2.4 2-3.6 2.1-3.7-1.1-1.7-2.9-1.9-3.5-1.9-1.5-.2-2.9.9-3.7.9-.8 0-1.9-.9-3.2-.8-1.6 0-3.1 1-4 2.4-1.7 3-.4 7.3 1.2 9.7.8 1.2 1.8 2.5 3 2.4 1.2 0 1.7-.8 3.1-.8s1.9.8 3.2.8c1.3 0 2.1-1.2 2.9-2.4.9-1.3 1.3-2.6 1.3-2.7-.1 0-2.4-.9-2.4-3.9ZM14 5.4c.7-.8 1.1-1.9 1-3-1 0-2.1.7-2.8 1.5-.6.7-1.2 1.8-1 2.9 1 .1 2.1-.6 2.8-1.4Z"/></symbol>
+    <symbol id="i-android" viewBox="0 0 24 24" fill="currentColor"><path d="M17.6 9.5 19.4 6.4a.4.4 0 0 0-.7-.4l-1.8 3.1A11 11 0 0 0 12 8a11 11 0 0 0-4.9 1.1L5.3 6a.4.4 0 0 0-.7.4l1.8 3.1A10.4 10.4 0 0 0 1 18h22a10.4 10.4 0 0 0-5.4-8.5ZM7 15.2a1.1 1.1 0 1 1 1.1-1.1A1.1 1.1 0 0 1 7 15.2Zm10 0a1.1 1.1 0 1 1 1.1-1.1 1.1 1.1 0 0 1-1.1 1.1Z"/></symbol>
+  </defs>
+</svg>
+
+<header class="top">
+  <div class="wrap">
+    <a class="brand" href="#inicio"><img src="logo.png" alt="" width="30" height="30">Prescrevo Seguro</a>
+    <span class="sp"></span>
+    <span class="pill"><i></i>Convite pessoal</span>
+  </div>
+</header>
+
+<main id="inicio">
+  <div class="wrap hero">
+    <div class="hero-grid">
+      <div class="reveal">
+        <div class="eyebrow">Para a Dra. Tuane Damaceno Couto</div>
+        <h1>Seu convite para testar o Prescrevo Seguro. <em>Catorze dias, sem custo.</em></h1>
+        <p class="lead">Este guia mostra, passo a passo, como se cadastrar, entrar pela primeira vez, deixar o Prescrevo Seguro na tela do seu celular e emitir seus primeiros documentos.</p>
+
+        <div class="letter">
+          <p>Tuane, preparei este acesso para você conhecer de perto a ferramenta que venho construindo para o nosso dia a dia de consultório e plantão. Gostaria muito da sua opinião sincera: o que ajuda, o que atrapalha e o que falta.</p>
+          <p>Você decide tudo. O Prescrevo Seguro escreve, calcula e organiza.</p>
+          <div class="sign">
+            <div class="av">JC</div>
+            <div><b>Dr. Jedson Castro</b><span>Ginecologia e Obstetrícia · criador do Prescrevo Seguro</span></div>
+          </div>
+        </div>
+
+        <div class="cta-row">
+          <a class="btn btn-primary" href="https://prescrevoseguro.com/signup" target="_blank" rel="noopener">Fazer meu cadastro<svg><use href="#i-arrow"/></svg></a>
+          <a class="btn btn-ghost" href="#passo-1">Ver o passo a passo</a>
+        </div>
+        <div class="facts">
+          <span><svg><use href="#i-clock"/></svg>Cadastro em 2 minutos</span>
+          <span><svg><use href="#i-card"/></svg>Sem cartão de crédito</span>
+          <span><svg><use href="#i-phone"/></svg>Celular e computador</span>
+        </div>
+      </div>
+
+      <div class="phone-stage reveal">
+        <div class="phone"><img src="inicio-celular.webp" alt="Tela Início do Prescrevo Seguro no celular, com atalhos para nova prescrição, atestado, cálculo de dose e exames" width="780" height="1688"></div>
+        <div class="phone-cap">A tela Início, no celular</div>
+      </div>
+    </div>
+  </div>
+
+  <nav class="steps-nav" aria-label="Etapas do convite">
+    <div class="wrap" id="chips">
+      <a class="chip" href="#passo-1" data-step="passo-1"><b>1</b>Cadastro</a>
+      <a class="chip" href="#passo-2" data-step="passo-2"><b>2</b>Primeiro acesso</a>
+      <a class="chip" href="#passo-3" data-step="passo-3"><b>3</b>No celular</a>
+      <a class="chip" href="#passo-4" data-step="passo-4"><b>4</b>Seu perfil</a>
+      <a class="chip" href="#passo-5" data-step="passo-5"><b>5</b>Usar no dia a dia</a>
+      <a class="chip" href="#passo-6" data-step="passo-6"><b>6</b>Próximas entradas</a>
+    </div>
+  </nav>
+
+  <div class="wrap">
+
+    <!-- 1 -->
+    <section class="step" id="passo-1">
+      <div class="step-head reveal">
+        <div class="num">1</div>
+        <div>
+          <h2>Faça o cadastro</h2>
+          <p>O cadastro é feito no site, pelo celular ou pelo computador. São só cinco campos.</p>
+          <span class="time">Cerca de 2 minutos</span>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="card reveal">
+          <ol class="sub">
+            <li>Toque em <a href="https://prescrevoseguro.com/signup" target="_blank" rel="noopener"><b>prescrevoseguro.com/signup</b></a> (ou no botão <span class="k">Fazer meu cadastro</span> no topo desta página).</li>
+            <li>Preencha <b>nome completo</b>, <b>CRM</b> no formato <span class="k">12345/UF</span>, <b>especialidade</b>, <b>telefone</b> e <b>e-mail</b>.</li>
+            <li>Use um e-mail que você abre com frequência: é para ele que vai o seu acesso, e é por ele que você entra nas próximas vezes.</li>
+            <li>Toque em <span class="k">Enviar cadastro</span>. A tela confirma com <b>Cadastro recebido</b>.</li>
+          </ol>
+          <div class="callout"><svg><use href="#i-info"/></svg><p>Todo cadastro é conferido por uma pessoa antes de liberar o acesso, porque o Prescrevo Seguro é de uso exclusivo de médicos. O prazo é de até 24 horas, mas no seu caso vou acompanhar de perto.</p></div>
+        </div>
+        <div class="mock reveal" aria-hidden="true">
+          <div class="mt">Cadastre-se no Prescrevo Seguro</div>
+          <div class="field"><label>Nome completo</label><div>Dra. Tuane Damaceno Couto</div></div>
+          <div class="field"><label>CRM</label><div>12345/UF</div></div>
+          <div class="field"><label>Especialidade</label><div>Sua especialidade</div></div>
+          <div class="field"><label>Telefone</label><div>(00) 00000-0000</div></div>
+          <div class="field"><label>E-mail</label><div>seu@email.com</div></div>
+          <div class="fakebtn">Enviar cadastro</div>
+          <div class="note">14 dias grátis · sem cartão de crédito · cancela quando quiser</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 -->
+    <section class="step" id="passo-2">
+      <div class="step-head reveal">
+        <div class="num">2</div>
+        <div>
+          <h2>Receba o e-mail e entre pela primeira vez</h2>
+          <p>Quando o cadastro for aprovado, chega um e-mail com o seu link de acesso. Os 14 dias de teste começam nesse momento.</p>
+          <span class="time">Cerca de 1 minuto</span>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="card reveal">
+          <ol class="sub">
+            <li>Abra o e-mail do Prescrevo Seguro. Se não encontrar, procure também em <b>Spam</b> ou <b>Promoções</b>.</li>
+            <li>Toque em <span class="k">Acessar Portal Web</span>. O link já faz a entrada por você, sem senha. Ele vale para um único uso.</li>
+            <li>Na primeira entrada, leia e aceite os <b>Termos de Uso e a Política de Privacidade</b> tocando em <span class="k">Li e aceito</span>. Sem esse aceite, o portal não gera documentos.</li>
+            <li>Pronto: você está na tela <b>Início</b>, em <b>app.prescrevoseguro.com</b>.</li>
+          </ol>
+          <div class="callout"><svg><use href="#i-info"/></svg><p>Abra esse primeiro link <b>no celular que você vai usar no dia a dia</b>, no Safari (iPhone) ou no Chrome (Android). Assim você já segue direto para a etapa 3.</p></div>
+        </div>
+        <div class="mock reveal" aria-hidden="true">
+          <div class="mt">Sua caixa de entrada</div>
+          <div class="mail">
+            <div class="from">Prescrevo Seguro</div>
+            <div class="subj">Seu cadastro foi aprovado</div>
+            <div style="color:var(--muted);font-size:13.5px">Você tem <b style="color:var(--text)">14 dias de teste grátis</b> a partir de hoje.</div>
+            <div class="bts"><span class="b1">Acessar Portal Web</span><span class="b2">Telegram (opcional)</span></div>
+          </div>
+          <div class="note" style="margin-top:14px">O botão do Telegram é opcional. Tudo deste guia é feito pelo portal.</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3 -->
+    <section class="step" id="passo-3">
+      <div class="step-head reveal">
+        <div class="num">3</div>
+        <div>
+          <h2>Coloque o Prescrevo Seguro na tela do celular</h2>
+          <p>Não é preciso baixar nada na loja de aplicativos. Você cria um ícone na tela inicial e ele abre o portal com um toque, como um aplicativo.</p>
+          <span class="time">Cerca de 30 segundos</span>
+        </div>
+      </div>
+
+      <div class="tabs reveal" role="tablist" aria-label="Escolha seu celular">
+        <button role="tab" id="tab-ios" aria-controls="p-ios" aria-selected="true"><svg><use href="#i-apple"/></svg>iPhone</button>
+        <button role="tab" id="tab-and" aria-controls="p-and" aria-selected="false" tabindex="-1"><svg><use href="#i-android"/></svg>Android</button>
+      </div>
+
+      <div class="panel" id="p-ios" role="tabpanel" aria-labelledby="tab-ios">
+        <div class="grid2">
+          <div class="card">
+            <div class="kicker">iPhone · pelo Safari</div>
+            <ol class="sub">
+              <li>Com o portal aberto e você já dentro (etapa 2), toque no botão <b>Compartilhar</b> do Safari, o quadrado com a seta para cima. Em versões recentes ele fica no menu <span class="k">···</span> ao lado do endereço.</li>
+              <li>Role a lista e toque em <span class="k">Adicionar à Tela de Início</span>.</li>
+              <li>Se aparecer a opção <b>Abrir como App Web</b>, <b>desligue</b>. Assim o ícone abre no Safari, onde você já está conectada, e não pede entrada de novo.</li>
+              <li>Confirme o nome <b>Prescrevo Seguro</b> e toque em <span class="k">Adicionar</span>. O ícone aparece na sua tela inicial.</li>
+            </ol>
+            <div class="callout warn"><svg><use href="#i-alert"/></svg><p>Se o seu iPhone não mostrar a opção <b>Abrir como App Web</b>, o ícone abre numa janela própria, separada do Safari, e vai pedir para entrar. Nesse caso, prefira salvar <b>app.prescrevoseguro.com</b> nos <b>Favoritos</b> do Safari e abrir por lá.</p></div>
+          </div>
+          <div class="mock" aria-hidden="true">
+            <div class="mt">Menu Compartilhar do Safari</div>
+            <div class="sheet">
+              <div class="row"><span>Copiar</span><svg><use href="#i-file"/></svg></div>
+              <div class="row"><span>Adicionar aos Favoritos</span><svg><use href="#i-star"/></svg></div>
+              <div class="row hl"><span>Adicionar à Tela de Início</span><svg><use href="#i-plus"/></svg></div>
+            </div>
+            <div class="sheet" style="margin-top:12px">
+              <div class="row"><span>Abrir como App Web</span><span class="toggle"></span></div>
+            </div>
+            <div class="homeicon"><img src="logo.png" alt="" width="56" height="56"><span>O ícone na tela inicial do seu iPhone</span></div>
+          </div>
+        </div>
+      </div>
+
+      <div class="panel" id="p-and" role="tabpanel" aria-labelledby="tab-and" hidden>
+        <div class="grid2">
+          <div class="card">
+            <div class="kicker">Android · pelo Chrome</div>
+            <ol class="sub">
+              <li>Com o portal aberto no Chrome e você já dentro (etapa 2), toque no menu <span class="k">⋮</span> no canto superior direito.</li>
+              <li>Toque em <span class="k">Adicionar à tela inicial</span>. Em alguns aparelhos a opção aparece como <b>Instalar app</b>.</li>
+              <li>Se perguntar, escolha <b>Criar atalho</b> ou <b>Instalar</b>, confirme o nome <b>Prescrevo Seguro</b> e toque em <span class="k">Adicionar</span>.</li>
+              <li>O ícone aparece na tela inicial e abre o portal já conectado.</li>
+            </ol>
+            <div class="callout"><svg><use href="#i-info"/></svg><p>Use o Chrome. Outros navegadores (Samsung Internet, por exemplo) também têm a opção, mas os nomes dos menus mudam.</p></div>
+          </div>
+          <div class="mock" aria-hidden="true">
+            <div class="mt">Menu do Chrome</div>
+            <div class="sheet">
+              <div class="row"><span>Nova guia</span><svg><use href="#i-plus"/></svg></div>
+              <div class="row"><span>Favoritos</span><svg><use href="#i-star"/></svg></div>
+              <div class="row hl"><span>Adicionar à tela inicial</span><svg><use href="#i-phone"/></svg></div>
+            </div>
+            <div class="homeicon"><img src="logo.png" alt="" width="56" height="56"><span>O ícone na tela inicial do seu Android</span></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4 -->
+    <section class="step" id="passo-4">
+      <div class="step-head reveal">
+        <div class="num">4</div>
+        <div>
+          <h2>Confira seu perfil antes do primeiro documento</h2>
+          <p>Seus dados de perfil saem no cabeçalho e no rodapé de receitas, atestados e pedidos de exame.</p>
+          <span class="time">Cerca de 3 minutos</span>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="card reveal">
+          <ol class="sub">
+            <li>No celular, toque em <span class="k">Mais</span> na barra de baixo e depois em <b>Conta</b>. No computador, <b>Conta</b> está no menu da esquerda.</li>
+            <li>Abra <b>Meu perfil</b> e confira nome, CRM, especialidade, clínica, endereço e telefone.</li>
+            <li>Se quiser, envie o logotipo do seu consultório. Ele aparece no topo dos documentos.</li>
+            <li>Em <b>Minha conta</b> você acompanha quantos dias de teste ainda restam.</li>
+          </ol>
+        </div>
+        <div class="mock reveal" aria-hidden="true">
+          <div class="mt">Barra de baixo, no celular</div>
+          <div class="sheet" style="display:grid;grid-template-columns:repeat(5,1fr);text-align:center;font-size:12.5px;font-weight:600">
+            <div style="padding:12px 4px;color:var(--accent-ink)">Início</div>
+            <div style="padding:12px 4px;color:var(--muted)">Prescrever</div>
+            <div style="padding:12px 4px;color:var(--muted)">Documentos</div>
+            <div style="padding:12px 4px;color:var(--muted)">Calcular</div>
+            <div style="padding:12px 4px;color:var(--text);background:var(--accent-soft)">Mais</div>
+          </div>
+          <div class="sheet" style="margin-top:12px">
+            <div class="row hl"><span>Conta · Meu perfil</span><svg><use href="#i-user"/></svg></div>
+            <div class="row"><span>Conta · Minha conta</span><svg><use href="#i-card"/></svg></div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5 -->
+    <section class="step" id="passo-5">
+      <div class="step-head reveal">
+        <div class="num">5</div>
+        <div>
+          <h2>Use no dia a dia</h2>
+          <p>Toque em cada função para ver o caminho. Na tela Início, você também pode simplesmente escrever o que precisa na caixa de baixo, como “atestado” ou “idade gestacional”, e o portal mostra a função certa.</p>
+        </div>
+      </div>
+
+      <div class="features">
+        <details class="feat reveal" open>
+          <summary><span class="ficon"><svg><use href="#i-file"/></svg></span><div><h3>Receita médica</h3><p>Fiel ao que você escreve, agrupada por via, em PDF.</p></div><svg class="chev"><use href="#i-down"/></svg></summary>
+          <div class="feat-body">
+            <span class="path">Prescrever → Receita médica</span>
+            <ol>
+              <li><b>Montar:</b> nome da paciente (alergias e uso contínuo são opcionais) e busque cada medicamento digitando duas letras ou mais.</li>
+              <li><b>Conferir:</b> revise a receita inteira antes de gerar.</li>
+              <li><b>Gerar:</b> toque em Gerar PDF da receita para abrir, imprimir ou baixar.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="feat reveal">
+          <summary><span class="ficon"><svg><use href="#i-flask"/></svg></span><div><h3>Solicitação de exames</h3><p>Laboratoriais e imagem, com indicação clínica.</p></div><svg class="chev"><use href="#i-down"/></svg></summary>
+          <div class="feat-body">
+            <span class="path">Documentos → Solicitação de exames</span>
+            <ol>
+              <li>Escolha os exames na lista de laboratoriais e de imagem, ou acrescente os seus.</li>
+              <li>Informe a indicação clínica, que é obrigatória.</li>
+              <li>Toque em Gerar PDF de Exames.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="feat reveal">
+          <summary><span class="ficon"><svg><use href="#i-edit"/></svg></span><div><h3>Atestado médico</h3><p>Padrão, gestante, comparecimento e aptidão.</p></div><svg class="chev"><use href="#i-down"/></svg></summary>
+          <div class="feat-body">
+            <span class="path">Documentos → Atestado médico</span>
+            <ol>
+              <li>Escolha o tipo de atestado.</li>
+              <li>Preencha os dados da paciente e o período.</li>
+              <li>Toque em Gerar PDF do Atestado.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="feat reveal">
+          <summary><span class="ficon"><svg><use href="#i-cal"/></svg></span><div><h3>Idade gestacional e IMC</h3><p>IG e DPP pela DUM, ultrassom ou DPP. IMC e IMC da gestante.</p></div><svg class="chev"><use href="#i-down"/></svg></summary>
+          <div class="feat-body">
+            <span class="path">Calcular → Idade gestacional</span>
+            <ol>
+              <li>Informe a DUM, os dados do ultrassom ou a DPP.</li>
+              <li>Veja IG de hoje, DPP e, se quiser, em que data a gestante terá determinada idade gestacional.</li>
+              <li>Comparando DUM e ultrassom, o portal mostra a diferença em dias. Qual datação adotar é decisão sua.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="feat reveal">
+          <summary><span class="ficon"><svg><use href="#i-calc"/></svg></span><div><h3>Outras calculadoras</h3><p>Peso fetal, dose pediátrica, função renal, bomba, ferro IV e mais.</p></div><svg class="chev"><use href="#i-down"/></svg></summary>
+          <div class="feat-body">
+            <span class="path">Calcular</span>
+            <ol>
+              <li>Peso fetal estimado (Hadlock) com percentil, gasometria arterial, dose pediátrica por peso, função renal, bomba de infusão, ferro IV (Ganzoni) e eletrólitos IV.</li>
+              <li>Use a busca no topo da tela para achar a calculadora pelo nome.</li>
+            </ol>
+          </div>
+        </details>
+
+        <details class="feat reveal">
+          <summary><span class="ficon"><svg><use href="#i-book"/></svg></span><div><h3>Protocolos e favoritos</h3><p>Seus modelos de prescrição, prontos com um toque.</p></div><svg class="chev"><use href="#i-down"/></svg></summary>
+          <div class="feat-body">
+            <span class="path">Mais → Protocolos · Prescrever → Favoritos</span>
+            <ol>
+              <li>Em Protocolos de prescrição, monte modelos estruturados e aplique na receita com um toque.</li>
+              <li>Em Meus protocolos PDF, envie os protocolos do seu serviço e faça perguntas sobre eles.</li>
+              <li>Em Favoritos, salve prescrições que você repete.</li>
+            </ol>
+          </div>
+        </details>
+      </div>
+
+      <div class="callout reveal" style="margin-top:20px"><svg><use href="#i-user"/></svg><p><b>Paciente ativo:</b> no topo de qualquer tela, toque em <b>Registrar paciente</b>. Nome, idade, alergias e medicamentos em uso passam a preencher os documentos da consulta. Ao terminar, toque em <b>Encerrar sessão</b>, e os dados não ficam guardados.</p></div>
+    </section>
+
+    <!-- 6 -->
+    <section class="step" id="passo-6">
+      <div class="step-head reveal">
+        <div class="num">6</div>
+        <div>
+          <h2>Nas próximas vezes</h2>
+          <p>Toque no ícone da tela inicial. Se o portal pedir para entrar de novo, é rápido e continua sem senha.</p>
+        </div>
+      </div>
+      <div class="grid2">
+        <div class="card reveal">
+          <ol class="sub">
+            <li>Na tela de entrada, digite o mesmo e-mail do cadastro e toque em <span class="k">Receber link de acesso</span>.</li>
+            <li>Abra o e-mail e toque no link. Ele vale por 30 minutos e funciona uma vez.</li>
+            <li>Por segurança, a conexão expira depois de alguns dias sem uso. É só repetir os dois passos acima.</li>
+          </ol>
+          <div class="callout"><svg><use href="#i-lock"/></svg><p>Ninguém do Prescrevo Seguro vai pedir sua senha, código ou link de acesso por mensagem. Não repasse o link do e-mail para outra pessoa.</p></div>
+        </div>
+        <div class="card reveal">
+          <div class="kicker">Antes de começar</div>
+          <h3>Sua lista de primeiros passos</h3>
+          <div class="bar-lbl" id="prog-lbl">0 de 6 concluídos</div>
+          <div class="bar"><i id="prog"></i></div>
+          <ul class="check" id="check">
+            <li><label><input type="checkbox" data-k="c1"><span>Enviei meu cadastro</span></label></li>
+            <li><label><input type="checkbox" data-k="c2"><span>Recebi o e-mail e entrei pelo link</span></label></li>
+            <li><label><input type="checkbox" data-k="c3"><span>Aceitei os Termos de Uso</span></label></li>
+            <li><label><input type="checkbox" data-k="c4"><span>Coloquei o ícone na tela do celular</span></label></li>
+            <li><label><input type="checkbox" data-k="c5"><span>Conferi meu perfil e CRM</span></label></li>
+            <li><label><input type="checkbox" data-k="c6"><span>Gerei meu primeiro documento</span></label></li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <div class="principle reveal">
+      <p class="serif">Você decide. O Prescrevo Seguro escreve, calcula e organiza.</p>
+      <p>Durante o teste, qualquer dúvida ou sugestão pode vir direto para mim pelo WhatsApp ou para <a href="mailto:prescrevoseguro@gmail.com">prescrevoseguro@gmail.com</a>. Sua opinião vai moldar as próximas versões.</p>
+      <div class="cta-row" style="justify-content:center;margin-top:22px">
+        <a class="btn btn-primary" href="https://prescrevoseguro.com/signup" target="_blank" rel="noopener">Fazer meu cadastro<svg><use href="#i-arrow"/></svg></a>
+      </div>
+    </div>
+  </div>
+</main>
+
+<footer>
+  <div class="wrap">
+    <div>Software de apoio à elaboração de documentos médicos. O médico decide e responde por todo documento.</div>
+    <div style="display:flex;flex-wrap:wrap;gap:12px;align-items:center;justify-content:space-between">
+      <span>Prescrevo Seguro · <a href="https://prescrevoseguro.com" target="_blank" rel="noopener">prescrevoseguro.com</a></span>
+      <span class="theme-sw" role="group" aria-label="Tema">
+        <button type="button" data-t="light">Claro</button>
+        <button type="button" data-t="dark">Escuro</button>
+        <button type="button" data-t="auto">Auto</button>
+      </span>
+    </div>
+  </div>
+</footer>
+
+<script>
+(function(){
+  var store = {
+    get:function(k){try{return localStorage.getItem(k)}catch(e){return null}},
+    set:function(k,v){try{localStorage.setItem(k,v)}catch(e){}}
+  };
+
+  // tema
+  var root=document.documentElement;
+  function applyTheme(t){
+    if(t==='light'||t==='dark') root.setAttribute('data-theme',t); else root.removeAttribute('data-theme');
+    document.querySelectorAll('.theme-sw button').forEach(function(b){b.setAttribute('aria-pressed',String(b.dataset.t===(t||'auto')))});
+  }
+  applyTheme(store.get('ps-convite-tema')||'auto');
+  document.querySelectorAll('.theme-sw button').forEach(function(b){
+    b.addEventListener('click',function(){store.set('ps-convite-tema',b.dataset.t);applyTheme(b.dataset.t)});
+  });
+
+  // abas iPhone / Android (Android pré-selecionado quando o aparelho é Android)
+  var tabs=[document.getElementById('tab-ios'),document.getElementById('tab-and')];
+  function sel(i){
+    tabs.forEach(function(t,j){
+      var on=i===j;
+      t.setAttribute('aria-selected',String(on));
+      t.tabIndex=on?0:-1;
+      document.getElementById(t.getAttribute('aria-controls')).hidden=!on;
+    });
+  }
+  tabs.forEach(function(t,i){
+    t.addEventListener('click',function(){sel(i)});
+    t.addEventListener('keydown',function(e){
+      if(e.key==='ArrowRight'||e.key==='ArrowLeft'){var n=(i+1)%2;sel(n);tabs[n].focus();e.preventDefault()}
+    });
+  });
+  if(/android/i.test(navigator.userAgent)) sel(1);
+
+  // lista de primeiros passos
+  var boxes=[].slice.call(document.querySelectorAll('#check input'));
+  function prog(){
+    var n=boxes.filter(function(b){return b.checked}).length;
+    document.getElementById('prog').style.width=(n/boxes.length*100)+'%';
+    document.getElementById('prog-lbl').textContent=n+' de '+boxes.length+' concluídos';
+  }
+  boxes.forEach(function(b){
+    b.checked=store.get('ps-convite-'+b.dataset.k)==='1';
+    b.addEventListener('change',function(){store.set('ps-convite-'+b.dataset.k,b.checked?'1':'0');prog()});
+  });
+  prog();
+
+  // etapa atual na barra
+  var chips=[].slice.call(document.querySelectorAll('.chip'));
+  var secs=chips.map(function(c){return document.getElementById(c.dataset.step)});
+  function mark(){
+    var y=window.scrollY+180, cur=-1;
+    secs.forEach(function(s,i){if(s.offsetTop<=y)cur=i});
+    chips.forEach(function(c,i){
+      c.classList.toggle('on',i===cur);
+      c.classList.toggle('done',i<cur);
+    });
+    if(cur>=0){
+      var c=chips[cur], bar=c.parentNode;
+      var l=c.offsetLeft-16, r=c.offsetLeft+c.offsetWidth-bar.clientWidth+16;
+      if(bar.scrollLeft>l) bar.scrollLeft=l; else if(bar.scrollLeft<r) bar.scrollLeft=r;
+    }
+  }
+  window.addEventListener('scroll',mark,{passive:true});
+  mark();
+
+  // entrada suave
+  var els=document.querySelectorAll('.reveal');
+  if('IntersectionObserver' in window){
+    var io=new IntersectionObserver(function(es){es.forEach(function(e){if(e.isIntersecting){e.target.classList.add('in');io.unobserve(e.target)}})},{rootMargin:'0px 0px -8% 0px'});
+    els.forEach(function(el){io.observe(el)});
+  } else els.forEach(function(el){el.classList.add('in')});
+})();
+</script>
+</body>
+</html>
